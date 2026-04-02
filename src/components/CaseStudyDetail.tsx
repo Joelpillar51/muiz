@@ -12,6 +12,17 @@ interface Project {
   prototypeUrl?: string;
   isPremium?: boolean;
   carouselImages?: string[];
+  role?: string;
+  duration?: string;
+  audience?: string;
+  problem?: string;
+  solution?: string;
+  process?: {
+    research?: string;
+    design?: string;
+    testing?: string;
+  };
+  impact?: string;
 }
 
 interface CaseStudyDetailProps {
@@ -116,10 +127,65 @@ const CaseStudyDetail = ({ project, isOpen, onClose }: CaseStudyDetailProps) => 
               <div className="right-panel">
                 <div className="content-body">
                   <h2 className="project-title">{project.title}</h2>
+                  
+                  {(project.role || project.duration) && (
+                    <div className="project-meta">
+                      {project.role && <span className="meta-item">Role: {project.role}</span>}
+                      {project.duration && <span className="meta-item">Duration: {project.duration}</span>}
+                    </div>
+                  )}
 
                   <div className="article-section">
                     <p className="lead-text">{project.description}</p>
                   </div>
+
+                  {project.problem && (
+                    <div className="case-section">
+                      <h3 className="section-heading">Context and Problem</h3>
+                      <p className="section-text">{project.problem}</p>
+                      {project.audience && (
+                        <p className="section-text target-audience"><strong>Target User:</strong> {project.audience}</p>
+                      )}
+                    </div>
+                  )}
+
+                  {project.process && (
+                    <div className="case-section">
+                      <h3 className="section-heading">Process</h3>
+                      {project.process.research && (
+                        <div className="process-step">
+                          <h4 className="step-title">Discovery</h4>
+                          <p className="section-text">{project.process.research}</p>
+                        </div>
+                      )}
+                      {project.process.design && (
+                        <div className="process-step">
+                          <h4 className="step-title">Design</h4>
+                          <p className="section-text">{project.process.design}</p>
+                        </div>
+                      )}
+                      {project.process.testing && (
+                        <div className="process-step">
+                          <h4 className="step-title">Testing</h4>
+                          <p className="section-text">{project.process.testing}</p>
+                        </div>
+                      )}
+                    </div>
+                  )}
+
+                  {project.solution && (
+                    <div className="case-section">
+                      <h3 className="section-heading">Solution</h3>
+                      <p className="section-text">{project.solution}</p>
+                    </div>
+                  )}
+
+                  {project.impact && (
+                    <div className="case-section">
+                      <h3 className="section-heading">Impact</h3>
+                      <p className="section-text impact-text">{project.impact}</p>
+                    </div>
+                  )}
 
                   {project.tags && project.tags.length > 0 && (
                     <div className="tags-section">
@@ -359,6 +425,66 @@ const CaseStudyDetail = ({ project, isOpen, onClose }: CaseStudyDetailProps) => 
               color: #a0a0a0 !important;
               line-height: 1.6 !important;
               margin: 0;
+            }
+            .project-meta {
+              display: flex;
+              gap: 1.5rem;
+              margin-bottom: 2rem;
+              color: #888;
+              font-size: 0.9rem;
+              border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+              padding-bottom: 1rem;
+              width: 100%;
+            }
+            .meta-item {
+              display: flex;
+            }
+            .case-section {
+              margin-bottom: 2.5rem;
+              width: 100%;
+            }
+            .section-heading {
+              font-size: 1.2rem;
+              color: #ffffff;
+              margin-bottom: 1rem;
+              font-weight: 500;
+              letter-spacing: -0.01em;
+            }
+            .section-text {
+              font-size: 1rem;
+              color: #a0a0a0;
+              line-height: 1.6;
+              margin-bottom: 1rem;
+            }
+            .target-audience {
+              margin-top: 1.5rem;
+              background: rgba(255, 255, 255, 0.03);
+              padding: 1rem;
+              border-radius: 8px;
+              color: #b0b0b0;
+            }
+            .target-audience strong {
+              color: #ededed;
+              font-weight: 500;
+            }
+            .process-step {
+              margin-bottom: 1.5rem;
+            }
+            .step-title {
+              font-size: 0.95rem;
+              color: #cccccc;
+              margin-bottom: 0.5rem;
+              font-weight: 500;
+              text-transform: uppercase;
+              letter-spacing: 0.05em;
+            }
+            .impact-text {
+              color: #ffffff;
+              font-weight: 400;
+              background: rgba(16, 185, 129, 0.05);
+              border-left: 2px solid #10b981;
+              padding: 1rem 1.5rem;
+              border-radius: 0 8px 8px 0;
             }
             .tags-section {
               margin-bottom: 3rem;

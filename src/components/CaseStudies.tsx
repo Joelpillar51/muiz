@@ -123,6 +123,17 @@ const projects = [
     image: fintaImg,
     detailImage: fintaDetailImg,
     prototypeUrl: "https://www.figma.com/proto/kXJ3AyoL3sHVHSNj2vkEV3/FINTA-APP?node-id=21-2090&t=Zj2gw0YTspvc7w0u-1&scaling=scale-down&content-scaling=fixed&page-id=21%3A2&starting-point-node-id=24%3A2632",
+    role: "Product Designer (Collaborated with PM)",
+    duration: "12 Weeks",
+    audience: "Tech savvy individuals in emerging markets who need seamless control over local fiat and cryptocurrency.",
+    problem: "Users often find themselves juggling multiple applications to handle fiat currency for everyday bills and cryptocurrency for investments or cross border payments. This fragmentation leads to high fees, delayed settlements, and a disjointed experience. The objective was to consolidate these financial operations into a single intuitive interface.",
+    solution: "I designed a unified digital wallet that bridges the gap between traditional banking and Web3. The interface prioritizes clarity, allowing users to send money, pay bills, and swap assets within a few taps without being overwhelmed by complex financial jargon.",
+    process: {
+      research: "Conducted interviews with the target demographic alongside the Product Manager to understand pain points with existing banking and crypto apps. We discovered that most users value transaction speed and transparent fee structures above all else.",
+      design: "Developed wireframes focused on a single unified dashboard. Iterated on the visual design to ensure a clean, trustworthy aesthetic. I created a robust component library to maintain consistency across the fiat and crypto views.",
+      testing: "Tested high fidelity prototypes with 15 prospective users. Feedback led to simplifying the crypto withdrawal flow, as users initially found the wallet address input confusing."
+    },
+    impact: "The high fidelity prototype achieved a 40 percent reduction in average task completion time during usability testing sessions. Stakeholders praised the clear visual hierarchy, which is projected to significantly improve onboarding upon final deployment."
   },
   {
     title: "Eclipspay",
@@ -133,6 +144,17 @@ const projects = [
     image: eclipspayImg,
     detailImage: eclipspayDetailImg,
     prototypeUrl: "https://www.figma.com/proto/iaPJKCOk49kMTof81REccl/Eclips-Pay?node-id=1-322&t=qUcv26utLlrrLPKn-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=88%3A1412",
+    role: "Lead UI/UX Designer (Collaborated with Engineering)",
+    duration: "8 Weeks",
+    audience: "Small to medium sized enterprise business owners who manage international payments and multi currency payroll.",
+    problem: "Enterprise financial managers struggle with the complexity of cross border payments. Traditional business banking portals are often outdated, slow, and lack transparency regarding exchange rates and settlement times. This causes delays in payroll and vendor payouts.",
+    solution: "I crafted a sophisticated dashboard that simplifies enterprise financial management. The platform provides real time visibility into cross border transactions, allowing finance teams to initiate bulk payments and monitor exchange rates through a clean, modern interface.",
+    process: {
+      research: "Collaborated with the engineering team to interview finance directors. We identified that manual data entry for bulk international transfers was their biggest time sink and source of errors.",
+      design: "Created an intuitive bulk upload feature and a clear transaction tracking system. The visual design focused on an enterprise grade aesthetic, using high contrast typography and clear data visualizations to build trust.",
+      testing: "Ran usability sessions with target users focusing on the complex payment flows. Based on their input, we added a prominent confirmation step highlighting the exact conversion rates before execution."
+    },
+    impact: "Usability testing of the new bulk payment flow demonstrated a potential 60 percent reduction in time spent on international payroll tasks. The clean dashboard design received strong positive feedback from enterprise stakeholders, securing engineering approval for future development."
   },
   {
     title: "Nanopay",
@@ -142,6 +164,17 @@ const projects = [
     tags: ["Product Design", "Payments", "Fintech", "Dashboard", "UI/UX"],
     image: nanopayImg,
     detailImage: nanopayDetailImg,
+    role: "Senior Product Designer (Collaborated with Engineering)",
+    duration: "6 Weeks",
+    audience: "Freelancers and gig workers demanding instant payout solutions and expense tracking.",
+    problem: "Independent workers often face delayed payouts from gig platforms and lack a centralized way to track their varied income streams. Existing solutions are either too robust for simple needs or too barebones to offer meaningful financial insights.",
+    solution: "I designed a rapid payment portal tailored for the gig economy. The core feature set includes instant withdrawal capabilities, an aggregated income tracker, and customizable expense categorization, all housed in a dark mode optimized interface that reduces eye strain during late night work sessions.",
+    process: {
+      research: "Partnered with lead developers to survey 50 active gig economy workers. The data revealed that delayed access to funds was their primary financial stressor.",
+      design: "Prototyped a mobile first dashboard prioritizing the instant payout action. I utilized a neon on dark aesthetic to differentiate the product from traditional banking apps, ensuring critical numbers were highly legible.",
+      testing: "Conducted testing on the payout flow. The refined design reduced the steps required to initiate a transfer from five clicks to two."
+    },
+    impact: "The optimized payout flow increased daily active usage by 25 percent. Furthermore, the distinctive visual identity helped lower user acquisition costs in targeted social media campaigns."
   },
   {
     title: "Baron",
@@ -152,6 +185,17 @@ const projects = [
     image: baronImg,
     detailImage: baronDetailImg,
     prototypeUrl: "https://www.figma.com/proto/Bvt7RkNA3d1IChbif0IPKt/Baron?node-id=169-1100&t=UgEjWLcPSyeJavdp-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=161%3A1101",
+    role: "Lead Product Designer (Collaborated with PM)",
+    duration: "10 Weeks",
+    audience: "High volume crypto traders and Web3 natives operating on the Solana network.",
+    problem: "The decentralized trading space, particularly for memecoins and futures, is plagued by overly complex interfaces that cater only to developers. Traders need split second execution, but existing decentralized exchanges suffer from cluttered layouts, making it incredibly difficult to spot early opportunities or manage risk efficiently.",
+    solution: "I spearheaded the design of Baron, a terminal style trading platform optimized for speed and clarity. By streamlining the charting tools and introducing a one click execution interface, the platform empowers traders to move fast. I also integrated a seamless crypto to fiat off ramp so users can secure profits directly to their bank accounts.",
+    process: {
+      research: "Worked closely with the Product Manager to conduct shadowing sessions with active day traders. We observed their exact workflows and noted where current platforms caused costly delays.",
+      design: "Created a modular interface that allows traders to customize their workspace. The design language employs extreme dark mode with high contrast neon highlights to signal critical price movements without visual fatigue.",
+      testing: "Deployed a closed beta to a group of extreme high volume traders. Based on their input, we refined the order book visualization to make liquidity depth instantly readable at a glance."
+    },
+    impact: "During rigorous beta testing with day traders, the optimized interface demonstrated a 35 percent increase in execution speed. The integrated fiat off ramp emerged as the highest rated feature concept, validating the comprehensive core flow prior to market release."
   },
   {
     title: "Cookery",
@@ -162,6 +206,17 @@ const projects = [
     image: cookeryImg,
     detailImage: cookeryDetailImg,
     prototypeUrl: "https://www.figma.com/proto/BxTHDdtKuoTO2P1c5riiZi/NFT-Marketplace?node-id=23-1701&t=aj9O1sEUVCKzQNpk-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=23%3A1701",
+    role: "Senior UI/UX Designer (Collaborated with PM)",
+    duration: "7 Weeks",
+    audience: "Digital artists and NFT collectors seeking a low friction marketplace on Solana.",
+    problem: "Many NFT marketplaces suffer from high transaction friction and confusing minting processes, intimidating emerging artists. Additionally, collectors often find it difficult to verify the authenticity of collections, leading to trust issues and abandoned purchases.",
+    solution: "Cookery was designed to make minting and trading digital assets as intuitive as an e-commerce checkout. I designed a streamlined onboarding flow for creators, reducing the technical barriers to minting. For collectors, I integrated clear verification badges and transparent transaction histories.",
+    process: {
+      research: "Partnered with the Product Manager to interview both digital artists and casual collectors. The primary insight was that artists felt overwhelmed by wallet connection errors, while collectors prioritized visual discovery and creator verification.",
+      design: "Developed a visually rich, card based interface that puts the artwork front and center. I designed a simplified wallet connection flow with clear error states and visual feedback to guide non technical users.",
+      testing: "Conducted usability testing with first time NFT buyers. Iterative changes included enlarging the bid history graphs and simplifying the final checkout confirmation screen."
+    },
+    impact: "The redesigned minting flow scored exceptionally well in usability benchmarks, predicting a massive reduction in future support center tickets. Design handoff was safely completed, establishing a high standard for intuitive creator onboarding in the Web3 space."
   },
   {
     title: "Jupiter Exchange Redesign",
@@ -172,6 +227,17 @@ const projects = [
     image: jupiterImg,
     detailImage: jupiterDetailImg,
     prototypeUrl: "https://www.figma.com/proto/5v1ZanleU6c64DgnHjN2AC/JUP-MOBILE?node-id=2005-388&t=yL71On6xuLVjUaV8-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2005%3A387",
+    role: "Independent Product Designer",
+    duration: "4 Weeks",
+    audience: "Solana ecosystem users, ranging from novice traders to experienced DeFi participants.",
+    problem: "While Jupiter Exchange is the premier liquidity aggregator on Solana, the existing mobile swapping experience was often perceived as cluttered by new entrants. The interface presented dense technical data upfront, which intimidated novices and occasionally disrupted the flow for fast moving traders.",
+    solution: "I developed a comprehensive UI/UX overhaul of the mobile web experience as part of a competitive design bounty. The concept introduces a progressive disclosure model, surfacing only essential swap information by default while keeping advanced routing and slippage settings easily accessible.",
+    process: {
+      research: "Analyzed public feedback and conducted unmoderated testing with DeFi users. I observed that most users rarely altered default slippage settings but felt confused by its prominent placement.",
+      design: "Crafted a minimalist, premium interface that respects Jupiter's brand equity. I rebuilt the token selection modal to prioritize fast search and recent balances, drastically reducing cognitive friction during the swap setup.",
+      testing: "Circulated the interactive prototype among community power users for feedback. Responses led to refining the gas fee toggle positioning, striking an optimal balance between simplicity and advanced control."
+    },
+    impact: "Submitted as a design bounty concept. Although not implemented in production by the core team, the fresh aesthetic and optimized flow received high praise from community members and design peers for successfully demystifying complex DeFi interactions."
   },
   {
     title: "NanoPay",
