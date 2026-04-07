@@ -5,6 +5,7 @@ const Footer = () => {
         <div className="copyright">
           © {new Date().getFullYear()} Muizz Ayomide Olanrewaju. All rights reserved.
         </div>
+        <a href="mailto:Muizzvisa@gmail.com" className="footer-email">Muizzvisa@gmail.com</a>
       </div>
 
       <style>{`
@@ -23,6 +24,14 @@ const Footer = () => {
         .copyright {
           font-size: 0.8rem;
           color: var(--color-text-muted);
+        }
+        .footer-email {
+          font-size: 0.8rem;
+          color: var(--color-text-muted);
+          text-decoration: none;
+        }
+        .footer-email:hover {
+          color: var(--color-accent);
         }
         @media (max-width: 768px) {
           .footer-bottom {
