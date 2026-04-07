@@ -17,9 +17,9 @@ const About = () => {
             <div className="number-container">
               <span className="number">8+</span>
               <div className="profile-trigger">
-                <img src={profilePic} alt="Joel Pillar" className="profile-thumb" />
+                <img src={profilePic} alt="Muizz Ayomide Olanrewaju" className="profile-thumb" />
                 <div className="profile-popup">
-                  <img src={profilePic} alt="Joel Pillar" className="profile-large" />
+                  <img src={profilePic} alt="Muizz Ayomide Olanrewaju" className="profile-large" />
                 </div>
               </div>
             </div>
@@ -46,14 +46,14 @@ const About = () => {
         >
           <div className="powered-pill">
             <div className="powered-label">
-              <span>I'M JOEL PILLAR</span>
+              <span>I'M MUIZZ AYOMIDE OLANREWAJU</span>
             </div>
           </div>
           <h2 className="about-title">A designer who thinks in <span className="highlight">Systems</span>.</h2>
 
           <div className="about-description">
             <p>
-              I’m a product designer with 8+ years of experience, including 5+ years in UI/UX, building scalable digital products that balance user needs with business goals.
+              I’m a designer with 8 years of experience, including 5+ years in UI/UX, building scalable digital products that balance user needs with business goals.
             </p>
             <p>
               I work at the intersection of product strategy, research, and interaction design, partnering with founders and teams to turn complex ideas into clear, high-impact experiences.

@@ -75,7 +75,7 @@ const Hero = ({ activeTab }: HeroProps) => {
               exit={{ scale: 0.8, opacity: 0 }}
               transition={{ type: "spring", stiffness: 300, damping: 25 }}
               src={pictureImg}
-              alt="Joel Pillar"
+              alt="Muizz Ayomide Olanrewaju"
               className="max-w-[90vw] max-h-[90vh] object-contain rounded-2xl shadow-2xl cursor-default"
               onClick={(e) => e.stopPropagation()}
             />
@@ -139,7 +139,7 @@ const Hero = ({ activeTab }: HeroProps) => {
           animate={{ opacity: 1, y: 0 }}
         >
           <div className="powered-label">
-            <span className="text-[#1d1d1b]">I’M JOEL PILLAR</span>
+            <span className="text-[#1d1d1b]">I’M MUIZZ AYOMIDE OLANREWAJU</span>
             <div
               className="relative group cursor-zoom-in w-[44px] h-[44px] sm:w-[48px] sm:h-[48px] rounded-full flex-shrink-0 flex items-center justify-center border border-[#10b981] p-[3px]"
               onClick={() => setIsImageExpanded(true)}
@@ -147,7 +147,7 @@ const Hero = ({ activeTab }: HeroProps) => {
               <div className="w-full h-full rounded-full overflow-hidden bg-white">
                 <img
                   src={pictureImg}
-                  alt="Joel Pillar"
+                  alt="Muizz Ayomide Olanrewaju"
                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
                 />
               </div>
